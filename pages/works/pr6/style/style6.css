@@ -1,0 +1,43 @@
+
+header {
+    border: 3px solid blue;
+    padding: 10px;
+}
+
+h1 {
+    color: red;
+    font-style: italic;
+}
+
+h2 {
+    text-decoration: underline;
+}
+
+nav {
+    color: red;
+}
+
+main {
+    color: blue;
+}
+
+section {
+    color: green;
+}
+
+article { /* бок. панель*/
+    color: brown;
+}
+
+sidebar {
+    color: gray;
+}
+
+footer {
+    color: red;
+    font-style: italic;
+}
+   .menu li a {
+   color: rgb(49, 20, 6);
+   text-decoration: none;
+}

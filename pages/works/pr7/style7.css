@@ -1,0 +1,70 @@
+.p1 {
+    text-align: center; /*Горизонтальное выравнивание*/
+}
+.p2 {
+    text-indent: 5%; /*Отступ в первой строке элемента*/
+}
+.p3 {
+    line-height: 200%; /*Высота строки*/
+}
+.p4 {
+    vertical-align: baseline; /*Вертикальное выравнивание*/
+}
+.p5 {
+    letter-spacing: 2px; /*Расстояние между словами*/
+}
+.p6 {
+    word-spacing: 0.25em; /*Расстояние между буквами*/
+}
+.p7 {
+    white-space: nowrap; /*Обработка пробелов*/
+}
+.p8 {
+    tab-size: 16; /*Настройка табуляции*/
+}
+.p9 {
+    text-transform: uppercase; /*Трансформирование текста*/
+}
+.p10 {
+    direction: rtl; /*Направление написания текста*/
+}
+#p11 {
+    unicode-bidi: embed; /*Направление написания слов в тексте*/
+}
+#p12 {
+    text-decoration: underline; /*Декорирование текста*/
+}
+#p13:first-letter { /*Форматирование первой буквы*/
+    font-size: 2em;
+    margin-right: 2px;
+    color: #EE9966;
+    font-weight: bold;
+    text-shadow: -1px -1px 1px white, 1px 1px 1px #9E9D99;
+}
+#p13:first-line { /*Форматирование первой строки абзаца*/
+    color: #EE9966;
+}
+#p14 {
+    quotes:'“' '”'; /*Форматирование кавычек*/
+}
+#p15 {
+    font-family: "Times New Roman", Georgia, Serif; /*Семейство шрифтов*/
+}
+#p16 {
+    font-style: italic; /*Стиль начертания шрифта*/
+}
+#p17 {
+    font-variant: small-caps; /*Вариант начертания шрифта*/
+}
+#p18 {
+    font-weight: bold; /*Насыщенность шрифта*/
+}
+#p19 {
+    font-size: large; /*Размер шрифта*/
+}
+#p20 {
+    color: crimson; /*Цвет шрифта*/
+}
+#p21 {
+    font: italic bold 14px/1.5 Times, 'New Century Schoolbook', serif;  /*Краткая запись свойств шрифта*/
+}

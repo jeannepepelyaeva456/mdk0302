@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пепеляева: обо мне</title>
+    <link rel="stylesheet" href="../styles/style.css"> 
+    <style>
+        form {margin: 30px;}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Персональный сайт Пепеляевой Жанны</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Главная</a></li>
+                <li><a href="news.html">Новости</a></li>
+                <li><a href="personal.html">Личный кабинет</a></li>
+                <li><a href="works/work.html">Мои работы</a></li>
+                <li><a href="login.html">Вход</a></li>
+                <li><a href="register.html">Регистрация</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Практическая работа № 4. Часть 1</h2>
+            <h2>Регистрация</h2>
+            <form method="post" action="../admin/register">
+                <label>фамилия:<input type="text" name="surname"></label><br/>
+                <label>имя:<input type="text" name="name"></label><br/>
+                <label>отчество:<input type="text" name="patronymic"></label><br/>
+                <label>email:<input type="text" name="email"></label><br/>
+                <label>дата рождения:<input type="date" name="birth"></label><br/>
+                <label>логин:<input type="text" name="login"></label><br/>
+                <label>пароль:<input type="password" name="password"></label><br/>
+                <label>подтверждение пароля:<input type="password" name="password_confirm"></label><br/>
+                <label>согласие на обработку персональных данных:<input type="checkbox" name="check"></label><br/><br/>
+                <input type="submit" value="Зарегистрироваться">
+            </from>
+        </section>
+        <section>
+            <h2>Мои увлечения</h2>
+            <p>рисование, хоббихорсинг, луксмаксинг</p>
+        </section>
+    </main>
+    <footer>
+        <p>Сайт разработан Пепеляевой Жанной © Все права защищены</p>
+    </footer>
+</body>
+</html>

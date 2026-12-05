@@ -1,0 +1,71 @@
+/* Фон для страниц*/
+body {
+    background: rgb(223, 199, 198);
+}
+nav ul li a {
+    color: rgb(247, 244, 244);
+}
+a {
+    color: rgb(0, 0, 0);
+}
+/* Оформление  заголовков */
+h1 {
+    font-size: 24px;
+}
+h2 {
+    font-size: 20px;
+}
+h3 {
+    font-size: 18px;
+}
+
+
+/* Ун.селектор */
+* {
+    font-family: arial;
+    font-family: verdana;
+    font-size: 16px;
+}
+   .menu li a {
+   color: rgb(49, 20, 6);
+   text-decoration: none;
+}
+/* Оформление кртинок для новостей */
+.prev {
+    width: 200px;
+    height: 100px;
+}
+.new1 {
+    background: url("../img/1.png");
+    background-size: cover;
+}
+.new2 {
+    background: url("../img/2.png");
+    background-size: cover;
+}
+.new3 {
+    background: url("../img/3.png");
+    background-size: cover;
+}
+
+/* Оформление верхнего меню */
+ul li {
+    display: inline-block;
+}
+ul {
+    background: rgb(158, 83, 64);
+}
+li {
+    padding: 10px;
+}
+
+/* flex-технология */
+.content {
+    display: flex;
+}
+main {
+    width: 70%
+}
+aside {
+    width: 30%
+}
