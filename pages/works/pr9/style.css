@@ -1,0 +1,117 @@
+nav ul li {
+    display: inline-block;
+    padding: 10px;
+}
+nav ul {
+    background-color: rgb(165, 133, 207);
+}
+
+.line {
+    padding: 0;
+}
+.line li {
+    background: pink;
+    display: inline-block;
+    padding: 15px;
+    margin: 15px;
+}
+
+.links {
+    margin-bottom: 30px;
+}
+.links a {
+    display: block;
+    width: 200px;
+    color: white;
+    background: blue;
+    text-decoration: none;
+    padding: 10px;
+    margin: 10px;
+}
+
+.blocks {
+    margin-bottom: 30px;
+}
+.blocks div {
+    display: inline;
+    padding: 15px;
+    margin: 15px;
+    background: red;
+    margin-top: 30px;
+}
+.blocks .non {
+    display: none;
+}
+
+.links-markers a {
+    display: list-item;
+    padding: 10px;
+    background: black;
+    width: 200px;
+    color: white;
+}
+
+.image {
+    background: url('img/weather-sun.jpg');
+    height: 80px;
+    width: 100px;
+    background-size: cover;
+    border: 3px dashed red;
+}
+.post1 {
+    background: #930303;
+    margin-bottom: 30px;
+    color: white;
+}
+.post2 {
+    background: #930303;
+    color: white;
+}
+.post1 .image {
+    float: inline-start;
+    margin-right: 20px;
+}
+.post2 .image {
+    float:inline-end;
+    margin-left: 20px;
+}
+
+
+
+
+.weather {
+    margin: 30px 50px 50px;
+    text-align: center;
+}
+.date div {
+    color: white;
+    display: inline-block;
+    width: 100px;
+    text-align: center;
+    font-size: 26px;
+    background-color: #0099b8;
+    padding: 5px;
+}
+.img div {
+    display: inline-block;
+    width: 110px;
+    height: 100px;
+    background-size: cover;
+}
+.img .sun-image {
+    background: url('img/weather-sun.jpg');
+}
+.img .snow-image {
+    background: url('img/weather-snow.jpg');
+}
+.img .wind-image {
+    background: url('img/weather-blizzard.jpg');
+}
+.temp div {
+    font-size: 16pt;
+    display: inline-block;
+    width: 110px;
+    text-align: center;
+    color: black;
+    font-size: 26px;
+}

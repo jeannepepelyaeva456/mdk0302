@@ -17,11 +17,11 @@ li {
 main {
     border: 1px solid orange;
 }
+main ul {
+    background: orange;
+}
 main li, main li a {
     display: inline-block;
-}
-main nav {
-    background: #F39C12;
 }
 main li a {
     text-decoration: none;

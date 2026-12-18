@@ -1,0 +1,74 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+section{
+    display: flex;
+    flex-wrap: wrap;
+    background: url("img/1.png");
+    background-size: cover;
+    color: white;
+}
+.team{
+    margin: 143px 375px 215px 375px;
+    width: 1170px;
+    height: 718px;
+}
+h3{
+    font-size: 32px;
+}
+h4{
+    font-size: 22px;
+}
+p{
+    font-size: 18px;
+    color: #C2C2C2;
+}
+.team p{
+    padding-top: 30px;
+    padding-bottom: 50px;
+}
+.man{ 
+    display: inline-flex;
+}
+.man p{
+    padding: 8px 27px 40px 55px;
+}
+.man h4{
+    padding:30px 89px 6px 100px ;
+    white-space: nowrap;
+}
+
+.m1{
+    width: 370px;
+    height: 529px;
+    padding-right: 30px;
+}
+.man1{
+    background: url("img/2.png");
+    width: 310px;
+    height:380px;
+    margin-left: 30px;
+}
+.man2{
+    background: url("img/3.png");
+    width: 310px;
+    height:380px;
+    margin-left: 30px;
+}
+.man3{
+    background: url("img/4.png");
+    width: 310px;
+    height:380px;
+    margin-left: 30px;
+}
+.m2{
+    width: 370px;
+    height: 529px;
+}
+.m3{
+    width: 370px;
+    height: 529px;
+    padding-left: 30px;
+}
+
