@@ -1,0 +1,237 @@
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+
+header {
+    background: aqua;
+    padding: 0px 40px;
+    display: flex;
+    align-items: center;
+}
+header h1 {
+    margin: 0;
+    font-size: 26px;
+    color: firebrick;
+    text-align: center;
+    flex: 1;
+}
+header nav ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    list-style-type: none;
+}
+header nav ul li a {
+    display: block;
+    padding: 10px 16px;
+    margin: 0 10px;
+    text-decoration: none;
+    color: darkgray;
+    background: white;
+    font-weight: bold;
+}
+header nav ul li a:hover {
+    color: white;
+    background: firebrick;
+}
+
+
+main {
+    flex: 1;
+    max-width: 1320px;
+    width: 100%;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+main h2 {
+    font-size: 24px;
+    color: firebrick;
+    margin: 10px 0 20px;
+}
+
+
+main section.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: flex-start;
+}
+
+
+main section.products article.card {
+    width: 280px;
+    background: white;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+main section.products .card .img-wrap {
+    width: 100%;
+    height: 210px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+    background: white;
+    border-radius: 8px;
+    overflow: visible;
+}
+main section.products .card .img-wrap img {
+    max-width: 90%;
+    max-height: 190px;
+    object-fit: contain;
+    display: block;
+}
+main section.products .card .badge {
+    position: absolute;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+main section.products .card .badge.sale {
+    top: -10px;
+    right: -8px;
+    background-color: firebrick;
+}
+main section.products .card .badge.new {
+    top: 42px;
+    right: -8px;
+    background-color: #7cc544;
+}
+main section.products .card h3 {
+    margin: 0 0 10px;
+    font-size: 14px;
+    font-weight: normal;
+    font-style: italic;
+    color: darkgray;
+    line-height: 1.35;
+    min-height: 38px;
+}
+main section.products .card .price-row {
+    margin-bottom: 8px;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+main section.products .card .price-old {
+    font-size: 18px;
+    color: darkgray;
+    text-decoration: line-through;
+}
+main section.products .card .price-current {
+    font-size: 21px;
+    font-weight: bold;
+    font-style: italic;
+    color: firebrick;
+}
+main section.products .card .meta-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: #555;
+}
+main section.products .card .rating-box {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+main section.products .card .rating {
+    display: inline-block;
+    font-size: 0;
+}
+main section.products .card .rating span {
+    padding: 0;
+    font-size: 17px;
+    line-height: 1;
+    color: lightgray;
+}
+main section.products .card .rating span:before {
+    content: '★';
+}
+main section.products .card .rating span.active {
+    color: gold;
+}
+main section.products .card .reviews-count {
+    color: darkgray;
+    font-size: 12px;
+}
+main section.products .card .brand {
+    color: darkgray;
+    font-size: 12px;
+}
+main section.products .card .brand span {
+    color: darkgray;
+    font-weight: 600;
+}
+main section.products .card .actions {
+    display: flex;
+    gap: 8px;
+}
+main section.products .card .btn-cart {
+    flex: 1;
+    padding: 9px 12px;
+    border: 2px solid darkgreen;
+    background: white;
+    color: darkgreen;
+    font-size: 15px;
+    font-style: italic;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+main section.products .card .btn-cart:hover {
+    background: darkgreen;
+    color: white;
+}
+main section.products .card .btn-favorite {
+    width: 42px;
+    height: 40px;
+    border: 1px solid darkgreen;
+    background: white;
+    color: #999;
+    font-size: 20px;
+    line-height: 1;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+main section.products .card .btn-favorite::before {
+    content: '♡';
+    font-size: 20px;
+    line-height: 1;
+}
+main section.products .card .btn-favorite:hover {
+    border-color: firebrick;
+    color: firebrick;
+}
+main section.products .card .btn-favorite:hover::before {
+    content: '♥';
+}
+
+
+footer {
+    background: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 18px 15px;
+    margin-top: 40px;
+    font-size: 14px;
+}
